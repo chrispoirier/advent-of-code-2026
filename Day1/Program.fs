@@ -1,4 +1,4 @@
-module Day1Part1
+module Day1
 
 open System 
 open System.IO
