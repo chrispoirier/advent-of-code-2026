@@ -1,0 +1,16 @@
+# .NET / F#
+bin/
+obj/
+artifacts/
+TestResults/
+packages/
+
+# IDE and user-specific files
+.vs/
+.idea/
+*.user
+*.suo
+
+# OS-generated files
+.DS_Store
+Thumbs.db
